@@ -76,9 +76,13 @@
     <div class="project-grid">
 
       <article class="project-card">
+        <a href="assets/screenshots/multi-agent-orchestration.png" target="_blank" rel="noopener">
+          <img class="project-shot" src="assets/screenshots/multi-agent-orchestration.png" alt="Terminal output of the multi-agent orchestration demo: a 4-agent execution trace, all steps OK, final status completed" loading="lazy" />
+        </a>
         <div class="project-tag">Agentic AI</div>
         <h3>Autonomous Multi-Agent Orchestration Platform</h3>
         <p>A planner–executor multi-agent system: a supervisor agent decomposes ambiguous goals into subtasks and routes them to specialized worker agents via a LangGraph state machine, with shared vector-backed memory, circuit breakers, and per-task token budgets.</p>
+        <p class="demo-note">Screenshot: real CLI output from a live run — supervisor plans 4 subtasks, routes them to research/code/validation/reporting agents, all succeed.</p>
         <ul class="stack">
           <li>LangGraph</li><li>LangChain</li><li>Python</li>
         </ul>
@@ -86,9 +90,13 @@
       </article>
 
       <article class="project-card">
+        <a href="assets/screenshots/llm-cost-gateway.png" target="_blank" rel="noopener">
+          <img class="project-shot" src="assets/screenshots/llm-cost-gateway.png" alt="Live dashboard of the LLM cost gateway showing cache hit rate, escalation rate, cost, and per-request routing log" loading="lazy" />
+        </a>
         <div class="project-tag">LLM Infra</div>
         <h3>LLM Cost & Latency Optimization Gateway</h3>
         <p>A model-routing gateway that scores query complexity in real time and dynamically chooses between a small fast model, a frontier model, or a semantic cache hit — with prompt compression and live cost/latency telemetry on a dashboard.</p>
+        <p class="demo-note">Screenshot: live dashboard after real queries — complex requests escalate to the frontier tier, repeats hit cache, ~98% simulated savings vs. frontier-only.</p>
         <ul class="stack">
           <li>FastAPI</li><li>Semantic caching</li><li>Model cascade</li>
         </ul>
@@ -96,9 +104,13 @@
       </article>
 
       <article class="project-card">
+        <a href="assets/screenshots/agent-eval-framework.png" target="_blank" rel="noopener">
+          <img class="project-shot" src="assets/screenshots/agent-eval-framework.png" alt="Trace viewer showing per-case eval scores (hallucination, tool correctness, completion, adherence) with expanded input/output detail" loading="lazy" />
+        </a>
         <div class="project-tag">Eval & Observability</div>
         <h3>AI Agent Evaluation & Observability Framework</h3>
         <p>A continuous evaluation pipeline scoring hallucination rate, tool-call correctness, task completion, and instruction adherence — wired into a CI gate so a regressed agent fails the build automatically, with a trace-level viewer for root-causing failures.</p>
+        <p class="demo-note">Screenshot: trace viewer on a real eval run — every case shows its full input, tool calls, and output alongside per-dimension scores.</p>
         <ul class="stack">
           <li>LLM-as-judge</li><li>CI/CD gate</li><li>Trace tooling</li>
         </ul>
@@ -106,9 +118,13 @@
       </article>
 
       <article class="project-card">
+        <a href="assets/screenshots/finetuning-distillation.png" target="_blank" rel="noopener">
+          <img class="project-shot" src="assets/screenshots/finetuning-distillation.png" alt="Terminal output of the distillation pipeline: training loss curve, quantization stats, and an A/B table comparing teacher vs distilled student" loading="lazy" />
+        </a>
         <div class="project-tag">Model Optimization</div>
         <h3>Fine-Tuning & Model Distillation Pipeline</h3>
         <p>Distills a frontier model's task performance into a small model via a from-scratch LoRA adapter implementation (frozen base weights + trainable low-rank update), then 4-bit quantizes it and benchmarks accuracy/latency/cost against the teacher in an A/B harness.</p>
+        <p class="demo-note">Screenshot: real run output — LoRA training converges, weights quantize to 4-bit at 8x compression, distilled student matches teacher accuracy at ~300x lower cost.</p>
         <ul class="stack">
           <li>LoRA/QLoRA</li><li>Distillation</li><li>Quantization</li>
         </ul>
@@ -116,9 +132,13 @@
       </article>
 
       <article class="project-card project-card-wide">
+        <a href="assets/screenshots/document-intelligence-portal-chat.png" target="_blank" rel="noopener">
+          <img class="project-shot" src="assets/screenshots/document-intelligence-portal-chat.png" alt="Document Intelligence Portal chat UI showing a real answer with a cited source document, plus the documents sidebar" loading="lazy" />
+        </a>
         <div class="project-tag">Full-Stack</div>
         <h3>Enterprise AI Document Intelligence Portal</h3>
         <p>A full-stack RAG application: Angular frontend with document upload, chat interface, and role-based dashboards; FastAPI backend with JWT auth + RBAC, per-user FAISS-backed retrieval, and pluggable embedding/LLM providers.</p>
+        <p class="demo-note">Screenshot: real browser session — logged in, uploaded a document, asked a question, got a cited answer. Admin-only dashboard is RBAC-gated both client- and server-side.</p>
         <ul class="stack">
           <li>Angular</li><li>FastAPI</li><li>JWT / RBAC</li><li>FAISS</li>
         </ul>

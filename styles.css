@@ -272,6 +272,22 @@ section h2 {
   margin-top: 8px;
 }
 
+.link-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.link-row .project-link {
+  margin-top: 0;
+}
+
+.project-link-secondary {
+  color: var(--text-dim) !important;
+  font-weight: 500 !important;
+}
+
 /* Skills */
 .skill-groups {
   display: grid;

@@ -3,249 +3,165 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Macharla — AI/ML Engineer</title>
+<title>Siva Macharla — AI/ML Engineer</title>
 <meta name="description" content="AI/ML Engineer portfolio — RAG systems, multi-agent orchestration, LLM infrastructure, and MLOps." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<div class="page">
+  <div class="wrap">
 
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="brand">Siva Macharla<span class="brand-dot">.</span></a>
-    <nav>
-      <a href="#work">work</a>
-      <a href="#experience">experience</a>
-      <a href="#skills">skills</a>
-      <a href="#contact">say hi</a>
-    </nav>
-  </div>
-</header>
+    <header class="site-header">
+      <div class="mark">Siva Macharla</div>
+    </header>
 
-<main>
-  <section class="hero" id="about">
-    <div class="hero-grid">
-      <div class="hero-index">01</div>
-      <div class="hero-copy">
-        <p class="hero-kicker">AI/ML engineer, currently at Scale AI</p>
-        <h1>I build the <span class="hl">plumbing</span> behind AI products —<br>the retrieval, the routing, the part that<br>catches it when it breaks.</h1>
-        <p class="lede">
-          Mid-senior AI/ML engineer focused on retrieval-augmented generation, agentic
-          systems, and the unglamorous production MLOps that keeps them from falling
-          over. Five real, runnable projects below — no slideware, click through and
-          poke at them.
-        </p>
-        <div class="hero-actions">
-          <a href="#work" class="btn btn-primary">see the work<span class="arrow">↓</span></a>
-          <a href="#contact" class="btn btn-ghost">get in touch</a>
+    <section class="intro">
+      <p class="dim"><span class="bright">Siva Macharla</span> is an AI/ML engineer working on retrieval, agents, and the infrastructure around large language models.</p>
+      <p class="dim">Currently at Scale AI. Previously IBM.</p>
+    </section>
+
+    <section class="rows">
+      <div class="row">
+        <div>
+          <div class="bright bold">Scale AI</div>
+          <div class="dim">AI/ML Engineer</div>
         </div>
+        <div class="dim nowrap">Feb 2025 –</div>
       </div>
-    </div>
-  </section>
-
-  <section class="experience" id="experience">
-    <p class="section-label">— experience</p>
-    <div class="timeline">
-      <div class="timeline-item">
-        <div class="timeline-head">
-          <h3>Scale AI</h3>
-          <span class="timeline-role">AI/ML Engineer</span>
-          <span class="timeline-date">Feb 2025 – Present, USA</span>
+      <div class="row">
+        <div>
+          <div class="bright bold">IBM</div>
+          <div class="dim">AI Engineer</div>
         </div>
-        <ul>
-          <li>Built retrieval-augmented generation (RAG) systems using LangChain and vector-based retrieval to improve response quality for LLM-powered tools</li>
-          <li>Developed backend inference APIs with FastAPI, containerized services with Docker, and deployed them on Kubernetes</li>
-          <li>Set up automated training and deployment pipelines with MLflow, GitHub Actions, and CI/CD</li>
-          <li>Used SageMaker, EC2, and S3 for training, deployment, and monitoring; ran ongoing LLM evaluation and prompt tuning</li>
-        </ul>
+        <div class="dim nowrap">2020–2023</div>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-head">
-          <h3>IBM</h3>
-          <span class="timeline-role">AI Engineer</span>
-          <span class="timeline-date">Apr 2020 – Dec 2023, India</span>
-        </div>
-        <ul>
-          <li>Built predictive regression and classification models with Scikit-learn, TensorFlow, and PyTorch on AWS SageMaker</li>
-          <li>Designed preprocessing and feature engineering pipelines on large datasets (SQL, Pandas, Apache Spark)</li>
-          <li>Built REST inference APIs with FastAPI and Flask for integration into enterprise applications</li>
-          <li>Supported NLP work on document processing, text classification, and semantic search with transformer models</li>
-        </ul>
+    </section>
+
+    <section class="block">
+      <h2>Stack</h2>
+      <div class="row">
+        <div class="dim">GenAI / Agentic</div>
+        <div class="dim nowrap">LangChain, LangGraph, LlamaIndex, RAG, LoRA/QLoRA</div>
       </div>
-    </div>
-  </section>
+      <div class="row">
+        <div class="dim">ML</div>
+        <div class="dim nowrap">PyTorch, TensorFlow, Scikit-learn, XGBoost</div>
+      </div>
+      <div class="row">
+        <div class="dim">MLOps / Cloud</div>
+        <div class="dim nowrap">Docker, Kubernetes, GitHub Actions, AWS</div>
+      </div>
+      <div class="row">
+        <div class="dim">Web</div>
+        <div class="dim nowrap">FastAPI, Angular, TypeScript, PostgreSQL, FAISS</div>
+      </div>
+    </section>
 
-  <section class="projects" id="work">
-    <p class="section-label">— five things I actually built</p>
-    <p class="section-note">Every one of these runs. Screenshots below are from real executions, not mockups — click "live demo" and run them yourself.</p>
+    <hr />
 
-    <div class="project-list">
+    <main class="projects">
 
-      <article class="project-row">
-        <div class="project-num">01</div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>Autonomous Multi-Agent Orchestration Platform</h3>
-            <span class="project-tag">agentic ai</span>
-          </div>
-          <p>A planner–executor multi-agent system: a supervisor agent decomposes ambiguous goals into subtasks and routes them to specialized worker agents via a LangGraph state machine, with shared vector-backed memory, circuit breakers, and per-task token budgets.</p>
+      <div class="group">
+        <h3>Projects</h3>
+
+        <article class="entry">
+          <p class="entry-lead"><span class="bright">Autonomous Multi-Agent Orchestration Platform</span> — a planner–executor system where a supervisor agent decomposes ambiguous goals and routes them to specialized worker agents via a LangGraph state machine, with shared memory, circuit breakers, and per-task token budgets.</p>
           <a class="shot-link" href="assets/screenshots/multi-agent-orchestration.png" target="_blank" rel="noopener">
-            <img class="project-shot" src="assets/screenshots/multi-agent-orchestration.png" alt="Terminal output of the multi-agent orchestration demo: a 4-agent execution trace, all steps OK, final status completed" loading="lazy" />
+            <img class="shot" src="assets/screenshots/multi-agent-orchestration.png" alt="Terminal output of the multi-agent orchestration demo: a 4-agent execution trace, all steps OK, final status completed" loading="lazy" />
           </a>
-          <p class="demo-note">Real CLI output from a live run — supervisor plans 4 subtasks, routes them to research/code/validation/reporting agents, all succeed.</p>
-          <div class="project-footer">
-            <ul class="stack">
-              <li>LangGraph</li><li>LangChain</li><li>Python</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://macharla-multi-agent-orchestration.onrender.com" class="project-link" target="_blank" rel="noopener">live demo</a>
-              <a href="https://github.com/sivamacharla/multi-agent-orchestration" class="project-link project-link-secondary" target="_blank" rel="noopener">source</a>
-            </div>
+          <p class="caption">Real CLI output — supervisor plans 4 subtasks, routes them through research/code/validation/reporting agents, all succeed.</p>
+          <div class="entry-foot">
+            <span class="dim">LangGraph · LangChain · Python</span>
+            <span class="links">
+              <a href="https://macharla-multi-agent-orchestration.onrender.com" target="_blank" rel="noopener">live demo</a>
+              <a href="https://github.com/sivamacharla/multi-agent-orchestration" target="_blank" rel="noopener">source</a>
+            </span>
           </div>
-        </div>
-      </article>
+        </article>
 
-      <article class="project-row">
-        <div class="project-num">02</div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>LLM Cost &amp; Latency Optimization Gateway</h3>
-            <span class="project-tag">llm infra</span>
-          </div>
-          <p>A model-routing gateway that scores query complexity in real time and dynamically chooses between a small fast model, a frontier model, or a semantic cache hit — with prompt compression and live cost/latency telemetry on a dashboard.</p>
+        <article class="entry">
+          <p class="entry-lead"><span class="bright">LLM Cost &amp; Latency Optimization Gateway</span> — a model-routing gateway that scores query complexity in real time and dynamically chooses between a small fast model, a frontier model, or a semantic cache hit, with live cost/latency telemetry on a dashboard.</p>
           <a class="shot-link" href="assets/screenshots/llm-cost-gateway.png" target="_blank" rel="noopener">
-            <img class="project-shot" src="assets/screenshots/llm-cost-gateway.png" alt="Live dashboard of the LLM cost gateway showing cache hit rate, escalation rate, cost, and per-request routing log" loading="lazy" />
+            <img class="shot" src="assets/screenshots/llm-cost-gateway.png" alt="Live dashboard of the LLM cost gateway showing cache hit rate, escalation rate, cost, and per-request routing log" loading="lazy" />
           </a>
-          <p class="demo-note">Live dashboard after real queries — complex requests escalate to the frontier tier, repeats hit cache, ~98% simulated savings vs. frontier-only.</p>
-          <div class="project-footer">
-            <ul class="stack">
-              <li>FastAPI</li><li>Semantic caching</li><li>Model cascade</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://macharla-llm-cost-gateway.onrender.com" class="project-link" target="_blank" rel="noopener">live demo</a>
-              <a href="https://github.com/sivamacharla/llm-cost-gateway" class="project-link project-link-secondary" target="_blank" rel="noopener">source</a>
-            </div>
+          <p class="caption">Live dashboard after real queries — complex requests escalate to the frontier tier, repeats hit cache, ~98% simulated savings vs. frontier-only.</p>
+          <div class="entry-foot">
+            <span class="dim">FastAPI · Semantic caching · Model cascade</span>
+            <span class="links">
+              <a href="https://macharla-llm-cost-gateway.onrender.com" target="_blank" rel="noopener">live demo</a>
+              <a href="https://github.com/sivamacharla/llm-cost-gateway" target="_blank" rel="noopener">source</a>
+            </span>
           </div>
-        </div>
-      </article>
+        </article>
 
-      <article class="project-row">
-        <div class="project-num">03</div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>AI Agent Evaluation &amp; Observability Framework</h3>
-            <span class="project-tag">eval &amp; observability</span>
-          </div>
-          <p>A continuous evaluation pipeline scoring hallucination rate, tool-call correctness, task completion, and instruction adherence — wired into a CI gate so a regressed agent fails the build automatically, with a trace-level viewer for root-causing failures.</p>
+        <article class="entry">
+          <p class="entry-lead"><span class="bright">AI Agent Evaluation &amp; Observability Framework</span> — a continuous evaluation pipeline scoring hallucination rate, tool-call correctness, task completion, and instruction adherence, wired into a CI gate so a regressed agent fails the build automatically.</p>
           <a class="shot-link" href="assets/screenshots/agent-eval-framework.png" target="_blank" rel="noopener">
-            <img class="project-shot" src="assets/screenshots/agent-eval-framework.png" alt="Trace viewer showing per-case eval scores (hallucination, tool correctness, completion, adherence) with expanded input/output detail" loading="lazy" />
+            <img class="shot" src="assets/screenshots/agent-eval-framework.png" alt="Trace viewer showing per-case eval scores (hallucination, tool correctness, completion, adherence) with expanded input/output detail" loading="lazy" />
           </a>
-          <p class="demo-note">Trace viewer on a real eval run — every case shows its full input, tool calls, and output alongside per-dimension scores.</p>
-          <div class="project-footer">
-            <ul class="stack">
-              <li>LLM-as-judge</li><li>CI/CD gate</li><li>Trace tooling</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://macharla-agent-eval-viewer.netlify.app" class="project-link" target="_blank" rel="noopener">live demo</a>
-              <a href="https://github.com/sivamacharla/agent-eval-framework" class="project-link project-link-secondary" target="_blank" rel="noopener">source</a>
-            </div>
+          <p class="caption">Trace viewer on a real eval run — every case shows its full input, tool calls, and output alongside per-dimension scores.</p>
+          <div class="entry-foot">
+            <span class="dim">LLM-as-judge · CI/CD gate · Trace tooling</span>
+            <span class="links">
+              <a href="https://macharla-agent-eval-viewer.netlify.app" target="_blank" rel="noopener">live demo</a>
+              <a href="https://github.com/sivamacharla/agent-eval-framework" target="_blank" rel="noopener">source</a>
+            </span>
           </div>
-        </div>
-      </article>
+        </article>
 
-      <article class="project-row">
-        <div class="project-num">04</div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>Fine-Tuning &amp; Model Distillation Pipeline</h3>
-            <span class="project-tag">model optimization</span>
-          </div>
-          <p>Distills a frontier model's task performance into a small model via a from-scratch LoRA adapter implementation (frozen base weights + trainable low-rank update), then 4-bit quantizes it and benchmarks accuracy/latency/cost against the teacher in an A/B harness.</p>
+        <article class="entry">
+          <p class="entry-lead"><span class="bright">Fine-Tuning &amp; Model Distillation Pipeline</span> — distills a frontier model's task performance into a small model via a from-scratch LoRA adapter, then 4-bit quantizes it and benchmarks accuracy/latency/cost against the teacher in an A/B harness.</p>
           <a class="shot-link" href="assets/screenshots/finetuning-distillation.png" target="_blank" rel="noopener">
-            <img class="project-shot" src="assets/screenshots/finetuning-distillation.png" alt="Terminal output of the distillation pipeline: training loss curve, quantization stats, and an A/B table comparing teacher vs distilled student" loading="lazy" />
+            <img class="shot" src="assets/screenshots/finetuning-distillation.png" alt="Terminal output of the distillation pipeline: training loss curve, quantization stats, and an A/B table comparing teacher vs distilled student" loading="lazy" />
           </a>
-          <p class="demo-note">Real run output — LoRA training converges, weights quantize to 4-bit at 8x compression, distilled student matches teacher accuracy at ~300x lower cost.</p>
-          <div class="project-footer">
-            <ul class="stack">
-              <li>LoRA/QLoRA</li><li>Distillation</li><li>Quantization</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://macharla-finetuning-distillation.onrender.com" class="project-link" target="_blank" rel="noopener">live demo</a>
-              <a href="https://github.com/sivamacharla/finetuning-distillation" class="project-link project-link-secondary" target="_blank" rel="noopener">source</a>
-            </div>
+          <p class="caption">Real run output — LoRA training converges, weights quantize to 4-bit at 8x compression, distilled student matches teacher accuracy at ~300x lower cost.</p>
+          <div class="entry-foot">
+            <span class="dim">LoRA/QLoRA · Distillation · Quantization</span>
+            <span class="links">
+              <a href="https://macharla-finetuning-distillation.onrender.com" target="_blank" rel="noopener">live demo</a>
+              <a href="https://github.com/sivamacharla/finetuning-distillation" target="_blank" rel="noopener">source</a>
+            </span>
           </div>
-        </div>
-      </article>
+        </article>
 
-      <article class="project-row">
-        <div class="project-num">05</div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>Enterprise AI Document Intelligence Portal</h3>
-            <span class="project-tag">full-stack</span>
-          </div>
-          <p>A full-stack RAG application: Angular frontend with document upload, chat interface, and role-based dashboards; FastAPI backend with JWT auth + RBAC, per-user FAISS-backed retrieval, and pluggable embedding/LLM providers. The biggest one here — worth clicking through.</p>
+        <article class="entry">
+          <p class="entry-lead"><span class="bright">Enterprise AI Document Intelligence Portal</span> — a full-stack RAG application: Angular frontend with document upload and chat, FastAPI backend with JWT auth + RBAC, per-user FAISS-backed retrieval, and pluggable embedding/LLM providers.</p>
           <a class="shot-link" href="assets/screenshots/document-intelligence-portal-chat.png" target="_blank" rel="noopener">
-            <img class="project-shot" src="assets/screenshots/document-intelligence-portal-chat.png" alt="Document Intelligence Portal chat UI showing a real answer with a cited source document, plus the documents sidebar" loading="lazy" />
+            <img class="shot" src="assets/screenshots/document-intelligence-portal-chat.png" alt="Document Intelligence Portal chat UI showing a real answer with a cited source document, plus the documents sidebar" loading="lazy" />
           </a>
-          <p class="demo-note">Real browser session — logged in, uploaded a document, asked a question, got a cited answer. Admin dashboard is RBAC-gated both client- and server-side.</p>
-          <div class="project-footer">
-            <ul class="stack">
-              <li>Angular</li><li>FastAPI</li><li>JWT / RBAC</li><li>FAISS</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://macharla-document-intelligence-portal.onrender.com" class="project-link" target="_blank" rel="noopener">live demo</a>
-              <a href="https://github.com/sivamacharla/document-intelligence-portal" class="project-link project-link-secondary" target="_blank" rel="noopener">source</a>
-            </div>
+          <p class="caption">Real browser session — logged in, uploaded a document, asked a question, got a cited answer. Admin dashboard is RBAC-gated client- and server-side.</p>
+          <div class="entry-foot">
+            <span class="dim">Angular · FastAPI · JWT/RBAC · FAISS</span>
+            <span class="links">
+              <a href="https://macharla-document-intelligence-portal.onrender.com" target="_blank" rel="noopener">live demo</a>
+              <a href="https://github.com/sivamacharla/document-intelligence-portal" target="_blank" rel="noopener">source</a>
+            </span>
           </div>
-        </div>
-      </article>
+        </article>
+      </div>
 
+    </main>
+
+    <section class="block">
+      <h2>Contact</h2>
+      <p class="dim">Open to AI/ML engineering roles and GenAI collaborations.</p>
+      <ul class="link-list">
+        <li><a href="mailto:vimjamsivamacharla@gmail.com">vimjamsivamacharla@gmail.com</a></li>
+        <li><a href="https://github.com/sivamacharla" target="_blank" rel="noopener">github.com/sivamacharla</a></li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="links">
+        <a href="https://github.com/sivamacharla" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:vimjamsivamacharla@gmail.com">Email</a>
+      </div>
+      <div class="dim">© 2026</div>
     </div>
-  </section>
-
-  <section class="skills" id="skills">
-    <p class="section-label">— what's in the toolbox</p>
-    <div class="skill-groups">
-      <div class="skill-group">
-        <h4>genai &amp; agentic ai</h4>
-        <p>LLMs, RAG, LangChain, LangGraph, LlamaIndex, Hugging Face, AutoGen, prompt engineering, embeddings, LoRA/QLoRA, multi-agent orchestration, LLM evaluation</p>
-      </div>
-      <div class="skill-group">
-        <h4>ml</h4>
-        <p>Classification, regression, clustering, time series forecasting, feature engineering, hyperparameter tuning</p>
-      </div>
-      <div class="skill-group">
-        <h4>frameworks</h4>
-        <p>PyTorch, TensorFlow, Scikit-learn, XGBoost, LightGBM, Django, Node.js, Express, Go</p>
-      </div>
-      <div class="skill-group">
-        <h4>mlops &amp; cloud</h4>
-        <p>Docker, GitHub Actions, CI/CD, FastAPI, AWS (SageMaker, EC2, S3, Lambda)</p>
-      </div>
-      <div class="skill-group">
-        <h4>databases</h4>
-        <p>PostgreSQL, Redis, Pinecone, FAISS</p>
-      </div>
-      <div class="skill-group">
-        <h4>full-stack / web</h4>
-        <p>Angular, TypeScript, JavaScript, HTML5, CSS3, REST APIs, JWT Authentication, RBAC</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <p class="section-label">— say hi</p>
-    <h2>Open to AI/ML engineering roles<br>and GenAI collaborations.</h2>
-    <a href="mailto:vimjamsivamacharla@gmail.com" class="btn btn-primary btn-large">vimjamsivamacharla@gmail.com</a>
-  </section>
-</main>
-
-<footer>
-  <p>Built by hand. No template.</p>
-</footer>
-
+  </footer>
+</div>
 </body>
 </html>

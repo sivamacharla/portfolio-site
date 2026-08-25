@@ -138,6 +138,21 @@
             </span>
           </div>
         </article>
+
+        <article class="entry">
+          <p class="entry-lead"><span class="bright">Redis-Backed Rate Limiter &amp; API Gateway</span> — a sliding-window rate limiter sitting in front of a protected endpoint, the way a real gateway gates access per client. Real Redis sorted-set implementation (ZADD/ZREMRANGEBYSCORE/ZCARD) with an in-memory fallback behind the same interface.</p>
+          <a class="shot-link" href="assets/screenshots/rate-limiter-gateway.png" target="_blank" rel="noopener">
+            <img class="shot" src="assets/screenshots/rate-limiter-gateway.png" alt="Rate limiter dashboard showing two independent clients: one throttled after hitting its limit, another starting fresh" loading="lazy" />
+          </a>
+          <p class="caption">Live dashboard, real requests — one client throttled after 5 requests in 10s, a second client unaffected, proving per-client isolation.</p>
+          <div class="entry-foot">
+            <span class="dim">FastAPI · Redis · Sliding window</span>
+            <span class="links">
+              <a href="https://macharla-rate-limiter-gateway.onrender.com" target="_blank" rel="noopener">live demo</a>
+              <a href="https://github.com/sivamacharla/rate-limiter-gateway" target="_blank" rel="noopener">source</a>
+            </span>
+          </div>
+        </article>
       </div>
 
     </main>
